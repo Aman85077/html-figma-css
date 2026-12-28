@@ -46,6 +46,7 @@ body{
 .wrap-1{background-color: var(--green50);}
 header h1{font-size: 20px; padding: 1.5rem 0;}
 header span{color: var(--orange);}
+.box{display: block;}
 header nav ul{gap: 0 3rem;}
 header nav ul a{font-weight: 500; color: inherit; border: 2px solid transparent; border-radius: 5px; padding: 1rem;}
 header nav ul .caret{color: inherit;}
@@ -55,6 +56,8 @@ header nav button:hover{border-color: var(--green75);}
 header nav a:hover{border-color: var(--green75);}
 header .menu{border: 2px solid transparent; padding: 1rem 1.5rem; border-radius: 5px; display: none;}
 header .menu:hover{border-color: var(--green75);}
+.carrcal{position: absolute; background-color: #5c5656ec; color: #000000; padding: 0.5rem; border-radius: 6px; display: none;}
+nav ul li:first-child:hover .carrcal{display: block;}
 .wrap-1 article .h-1{margin-top: 4rem;}
 .wrap-1 article .h-1 h2{font-weight: bold; font-size: 50px;}
 .wrap-1 article .h-1 p{font-weight: 500; font-size: 20px;}
@@ -86,8 +89,8 @@ article section a:hover{border-color: var(--green75);}
 .port-int h3{margin-top: 4.3rem; font-weight: 600; font-size: 22px;}
 .port-int p{margin: 1.4rem 0 9.8rem; font-size: 15px;}
 .tmain{gap: 2rem;}
-.thad section{box-shadow: 0 4px 4px 0 #000000; padding: 4rem; border-radius: 20px; margin-bottom: 11.8rem; min-width: 470px; height: 260px;}
-.msec{gap: 4.5rem; overflow-x: hidden; }
+.thad section{box-shadow: 0 4px 4px 0 #000000; padding: 4rem; border-radius: 20px; margin-bottom: 11.8rem;  height: auto;}
+.msec div{ margin: 0.5rem; }
 .thad section h3{font-weight: 400; font-size: 18px;}
 .thad section strong{font-weight: 600; font-size: 20px;}
 .ticon{gap: 1rem;}
@@ -134,7 +137,7 @@ article section a:hover{border-color: var(--green75);}
     .col-t-9{grid-column: span 9;}
     .col-t-10{grid-column: span 10;}
     .col-t-11{grid-column: span 11;}
-    .col-t-12{grid-column: span 12;}
+    .col-t-12{grid-column: span 12;} 
     header nav ul{gap: 0 1rem;}
     .wrap-1 .ico-con{flex-flow: column wrap; align-items: center; gap: 2rem;}
     .proj-col:nth-child(2){border-right: none;}
@@ -158,7 +161,11 @@ article section a:hover{border-color: var(--green75);}
     .col-m-11{grid-column: span 11;}
     .col-m-12{grid-column: span 12;}
     header .menu{display: inline-block;}
-    header nav{display: none;}
+    /* header nav{display: none;} */
+    header nav ul{flex-direction: column;}
+    nav ul:first-child{align-items: normal; padding-left: 1rem;}
+    header nav{position: absolute; top: 55px; background-color: #8B8B8B; border-radius: 6px; left: 1rem; right: 1rem; display: none;}
+    nav button{margin: 0.5rem 0;}
     .col-m-o-bef{order: -1;}
     .wrap-1 article .h-1 h2{font-weight: bold; font-size: 40px;}
     .proj-col{border-right: none;}
